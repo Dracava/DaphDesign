@@ -1,0 +1,5 @@
+exclude:
+  - cloudflare
+  - netlify
+  - README-CONTACT.md
+  - assets/images
